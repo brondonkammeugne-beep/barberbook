@@ -77,7 +77,7 @@
 
             {{-- Footer d'authentification --}}
             <div class="mt-12 text-center reveal visible" style="transition-delay: 200ms;">
-                <p class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.4em] mb-4">Propulsé par l'IA & Groq SDK</p>
+                <p class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.4em] mb-4"></p>
                 <div class="flex items-center justify-center gap-3">
                     <div class="h-[1px] w-8 bg-gradient-to-r from-transparent to-gray-700"></div>
                     <span class="text-gray-600 Outfit text-xs italic">Brondon Landry Studio</span>
